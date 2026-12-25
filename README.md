@@ -81,3 +81,12 @@ These are demo applications provided as-is. For issues related to:
 ## License
 
 MIT - This is sample code for demonstration purposes.
+
+
+## 🔌 Extension Notes
+Compatibility varies by runtime version.
+Check release notes before upgrade.
+## 🤝 Contributing
+Feature requests and compatibility fixes are welcomed.
+## 📄 License
+MIT
