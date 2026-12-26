@@ -120,3 +120,12 @@ Map<String, List<Post>> postsByUser = postRepo.findByUserIdIn(ids)
 ### Detect N+1 in dev
 Enable Hibernate statistics and watch for `PrepareStatement` count exceeding expected.
 We also have an `@NPlusOneDetector` aspect — look for it in `dev` profile logs.
+
+
+## 📚 Citation
+If this code helps your research, please cite our paper.
+## ⚠️ Reproducibility
+Experimental results may vary on different hardware and datasets.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
